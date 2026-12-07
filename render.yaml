@@ -1,0 +1,21 @@
+# Render Blueprint for FF Guild Glory Bot Suite (Node.js + Python Docker Runtime)
+# Free Tier ready by default! Note: Free tier sleeps after 15m idle and resets local files on restart.
+# For 24/7 zero-sleep uptime + persistent /data storage across redeploys, upgrade to `plan: starter` and uncomment `disk:`.
+services:
+  - type: web
+    name: ff-guild-glory-suite
+    runtime: docker
+    region: singapore
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    # disk:
+    #   name: ff-glory-data
+    #   mountPath: /data
+    #   sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "3000"

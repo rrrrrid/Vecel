@@ -1,0 +1,39 @@
+{
+  "guild_id": "3107462157",
+  "region": "BD",
+  "password": "FFFZ",
+  "guild_wars": {
+    "enabled": true,
+    "gamePlaylist": "br_ranked",
+    "days": [
+      3,
+      5,
+      6
+    ],
+    "startTime": "00:00",
+    "endTime": "23:59",
+    "timezone": "Asia/Dhaka",
+    "overrideMode": "auto",
+    "autoJoinGuild": true,
+    "gwLobbyCode": 123,
+    "gwStartCode": 410,
+    "gwModeId": 1,
+    "gwMapId": 1,
+    "gwCustomStartHex": ""
+  },
+  "cluster": {
+    "profile": "ultra_safe",
+    "cooldownMinSec": 25,
+    "cooldownMaxSec": 45,
+    "sessionsBeforeRest": 5,
+    "restMinSec": 150,
+    "restMaxSec": 260,
+    "squadStaggerSec": 3.5,
+    "consecFailQuarantine": 3,
+    "quarantineCooldownMin": 30,
+    "autoReplaceBanned": false,
+    "proxyRotationMode": "per_squad"
+  },
+  "proxies": [],
+  "updated_at": "2026-11-30T03:55:01.975Z"
+}
